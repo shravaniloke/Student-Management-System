@@ -19,6 +19,8 @@ This is a desktop-based **Student Management System** developed using **Java Swi
 - ✅ Clean and intuitive user interface
 
 
+## Jar file link https://drive.google.com/file/d/1F-RSWTM1TIR0mo3NvR8X7RneX6zk5Ft4/view?usp=drive_link
+
 ## 📷 Screenshots
 <img width="603" height="618" alt="image" src="https://github.com/user-attachments/assets/8860db79-fdf1-49f8-afb2-3313830d871b" />
 <img width="727" height="987" alt="image" src="https://github.com/user-attachments/assets/3184c84a-110b-4fb3-872f-bcd7d186cc5d" />
